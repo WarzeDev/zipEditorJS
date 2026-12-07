@@ -1,0 +1,21 @@
+{
+  "name": "zipEditor",
+  "short_name": "zipEditor",
+  "description": "Open, edit and export zip files in your browser.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#14161a",
+  "theme_color": "#4f6df5",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "file_handlers": [
+    {
+      "action": "./",
+      "accept": {
+        "application/zip": [".zip", ".jar", ".apk", ".epub", ".docx", ".xlsx", ".pptx", ".mrpack", ".mcpack"]
+      }
+    }
+  ]
+}

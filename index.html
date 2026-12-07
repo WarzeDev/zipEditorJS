@@ -1,18 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>zipEditorJS</title>
-	<script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/2.0.0/FileSaver.min.js"></script>
-	<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.7.1/jszip.min.js"></script>
-	<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip-utils/0.1.0/jszip-utils.min.js"></script>
-	<script type="text/javascript" src="zipEditor.js"></script>
-	<link rel="stylesheet" type="text/css" href="zipEditor.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>zipEditor — edit zip files in your browser</title>
+  <meta name="description" content="Open, browse, edit and export zip files entirely in your browser. Text and code editor, image editor, media preview and hex viewer. Nothing is uploaded.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles/zip-editor.css">
+  <style>
+    html, body { margin: 0; height: 100%; }
+    #app { height: 100vh; height: 100dvh; }
+  </style>
+  <script type="module" src="src/main.js"></script>
 </head>
-<body style="background-color:black;">
-	<script type="text/javascript">
-		zipEditorInit();
-	</script>
+<body>
+  <div id="app"></div>
+  <noscript>zipEditor needs JavaScript to run.</noscript>
 </body>
 </html>
